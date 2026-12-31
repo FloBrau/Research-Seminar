@@ -1,0 +1,5 @@
+03_Data*/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+04_CitedWorks*.parquet filter=lfs diff=lfs merge=lfs -text
+05_*.parquet filter=lfs diff=lfs merge=lfs -text
+08_*.parquet filter=lfs diff=lfs merge=lfs -text
+09_*.parquet filter=lfs diff=lfs merge=lfs -text
